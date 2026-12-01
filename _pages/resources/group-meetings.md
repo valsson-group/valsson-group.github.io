@@ -7,7 +7,7 @@ sidebar:
   nav: "resources"
 ---
 
-Updated November 16, 2026 
+Updated December 1, 2026 
 
 ## Fall 2026 
 
@@ -30,7 +30,7 @@ Updated November 16, 2026
   Subgroup Meeting: PROTACs    
 
 - December 4, 2026     
-  Journal Club -- Omar: TBD   
+  Journal Club -- Omar: [GroScore: Automated Scoring of Protein–Protein Interactions Using Bidirectional Steered Molecular Dynamics](https://doi.org/10.1021/acs.jcim.6c01771)    
   Whiteboard Theory Discussions -- Person TBD: Lennard-Jones potential     
   Individual Meetings: Aloka, Oriana, Austin, Sara, Jaya    
   Subgroup Meeting: Biomolecules    
