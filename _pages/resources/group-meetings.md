@@ -7,7 +7,7 @@ sidebar:
   nav: "resources"
 ---
 
-Updated December 1, 2026 
+Updated December 9, 2026 
 
 ## Fall 2026 
 
@@ -18,22 +18,19 @@ Updated December 1, 2026
 ### Group Meeting Schedule      
 
 - December 18, 2026     
-  Journal Club -- Austin: TBD   
-  Whiteboard Theory Discussions -- Person TBD: Topic TBD              
+  Journal Club -- Oriana: TBD   
   Individual Meetings: Aloka, Oriana, Austin, Sara, Jaya    
-  Subgroup Meeting: Molecular Crystals  
+  No Subgroup Meeting   
 
 - December 11, 2026     
-  Journal Club -- Oriana: TBD   
-  Whiteboard Theory Discussions -- Person TBD: Topic TBD              
+  No Group Meeting    
   Individual Meetings: Kabita, Logan, Shikshya, Dipesh   
   Subgroup Meeting: PROTACs    
 
 - December 4, 2026     
   Journal Club -- Omar: [GroScore: Automated Scoring of Protein–Protein Interactions Using Bidirectional Steered Molecular Dynamics](https://doi.org/10.1021/acs.jcim.6c01771)    
-  Whiteboard Theory Discussions -- Person TBD: Lennard-Jones potential     
   Individual Meetings: Aloka, Oriana, Austin, Sara, Jaya    
-  Subgroup Meeting: Biomolecules    
+  Subgroup Meeting: Biomolecules   
 
 - November 27, 2026     
   No Group Meeting -- Thanksgiving Break    
@@ -43,7 +40,7 @@ Updated December 1, 2026
 - November 20, 2026 -- Starts at 1:00 pm     
   Research Updates   
   Individual Meetings: Kabita, Logan, Shikshya, Dipesh   
-  Subgroup Meeting: Molecular Crystals 
+  No Subgroup Meeting    
 
 - November 13, 2026     
   ACS SWRM Practice Presentations  
