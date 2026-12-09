@@ -79,7 +79,7 @@ Article Code Repository on Github: [jhenin/Methods-for-enhanced-sampling-and-fre
 Nano Lett. 22, 9847-9853 (2022)  
 DOI: [10.1021/acs.nanolett.2c02848](https://doi.org/10.1021/acs.nanolett.2c02848)  
 ChemRxiv: [10.26434/chemrxiv-2022-mw1cs-v3](https://doi.org/10.26434/chemrxiv-2022-mw1cs-v3)  
-Dataset: [![DOI](https://zenodo.org/badge/DOI/https://doi.org/10.5281/zenodo.5940139.svg)](https://doi.org/https://doi.org/10.5281/zenodo.5940139)  
+Dataset: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5940139.svg)](https://doi.org/10.5281/zenodo.5940139)
 
 0. J. Rydzewski, M. Chen, T. K. Ghosh, and **O. Valsson**  
 *Reweighted Manifold Learning of Collective Variables from Enhanced Sampling Simulations*  
