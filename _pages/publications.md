@@ -18,6 +18,11 @@ Members of the Valsson Research Group highlighted in boldface:
 
 ## With University of North Texas Affiliation
 
+0. **K. Alam**<sup>#</sup>, **P. Si**<sup>#</sup>, **S. Bhusal**<sup>#</sup> and **O. Valsson**  
+*Classifying Local Molecular Environments in Molecular Crystal Polymorphs using SOAP-PCA*    
+Preprint -- ChemRxiv (2026)    
+ChemRxiv: [10.26434/chemrxiv.15013738/v1](https://doi.org/10.26434/chemrxiv.15013738/v1)  
+
 0. **S. Bhusal**<sup>#</sup> and **O. Valsson**  
 *Characterizing the conformational ensemble of PROTAC degraders in solutions via atomistic simulations*  
 Phys. Chem. Chem. Phys. 27, 24211-24224 (2025)         
