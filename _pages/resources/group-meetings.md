@@ -7,7 +7,7 @@ sidebar:
   nav: "resources"
 ---
 
-Updated December 17, 2026 
+Updated December 18, 2026 
 
 ## Fall 2026 
 
@@ -18,7 +18,7 @@ Updated December 17, 2026
 ### Group Meeting Schedule      
 
 - December 18, 2026     
-  Journal Club -- Oriana: [State predictive information bottleneck](https://doi.org/10.1063/5.0038198)    
+  General Discussions   
   Individual Meetings: Aloka, Oriana, Austin, Sara, Jaya    
   No Subgroup Meeting   
 
